@@ -1,0 +1,5 @@
+Seus arquivos foram criptografados!
+
+(Isso é apenas uma simulação educacional)
+
+Para recuperar os arquivos, execute o script decrypt.py.
